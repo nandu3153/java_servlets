@@ -1,0 +1,18 @@
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Git files
+.git/
+.gitignore
+
+# Maven build output
+target/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
